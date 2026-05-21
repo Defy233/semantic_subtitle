@@ -1,0 +1,15 @@
+{
+  "name": "semantic_subtitle",
+  "version": "1.0.0",
+  "description": "给定音频文件，按照语义打上时间戳，按需做翻译，和输入的音频对齐时长后，输出字幕文件。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}
